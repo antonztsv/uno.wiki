@@ -7,3 +7,8 @@ anbindung von verschiende ticket systeme, konzert -> fußball, wie viele plätze
 - authentifizierungsservice 
 - variablen präziser
 - datenschutz
+
+-----
+
+
+!keine credentials im repo hinterlassen
