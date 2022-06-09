@@ -5,3 +5,5 @@ anbindung von verschiende ticket systeme, konzert -> fußball, wie viele plätze
 - jwt token
 - pull recommend service
 - authentifizierungsservice 
+- variablen präziser
+- datenschutz
