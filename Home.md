@@ -8,7 +8,7 @@ TODO:
 - [x] wenn ein neues spiel gestartet, behält man die alte hand
 - [ ] check rule_service connection before hand check
 - [ ] Clear starage automatisch, wenn jwt token abgelaufen ist (nach 1h)
-- [ ] Frontend überarbeiten
+- [ ] Frontend überarbeiten (copy button for gameid)
 
 
 
