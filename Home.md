@@ -12,6 +12,7 @@ TODO:
 - [ ] Add Latest Winners Page
 - [x] Frontend überarbeiten (copy button for gameid)
 - [ ] BUG: Handkarten werden beim ziehen manchmal nicht aktualisiert
+- [ ] DOKU: warum react im frontend?
 
 
 
