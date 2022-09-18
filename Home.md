@@ -8,7 +8,7 @@ TODO:
 - [x] wenn ein neues spiel gestartet, behält man die alte hand
 - [ ] check rule_service connection before hand check
 - [ ] Clear starage automatisch, wenn jwt token abgelaufen ist (nach 1h)
-- [ ] Frontend überarbeiten (copy button for gameid)
+- [x] Frontend überarbeiten (copy button for gameid)
 - [ ] BUG: Handkarten werden beim ziehen manchmal nicht aktualisiert
 
 
